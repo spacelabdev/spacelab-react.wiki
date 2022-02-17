@@ -1,7 +1,5 @@
 <div align="center">
-  <a href="https://github.com/spacelabdev/spacelab-react">
-    <img src="Images/logo.jpeg" alt="Logo" width="80" height="80">
-  </a>
+  [[https://github.com/spacelabdev/spacelab-react/Angie/Images/path/to/logo.png|logo]]
 
 <h3 align="center">Spacelab</h3>
 
