@@ -1,5 +1,5 @@
 <div align="center">
-  [[https://github.com/spacelabdev/spacelab-react/Angie/Images/path/to/logo.png|logo]]
+  [[https://github.com/spacelabdev/spacelab-react/Angie/Images/logo.png|logo]]
 
 <h3 align="center">Spacelab</h3>
 
