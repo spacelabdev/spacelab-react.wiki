@@ -17,6 +17,18 @@
   </p>
 </div>
 
+DOCUMENTATION:
+
+Backend Team: Onboarding
+https://docs.google.com/document/d/1vNgFxQKgLfJ-k_5OWXZb8lC90JMp0StHIrW9baSBcUQ/edit?usp=sharing
+
+EC2, GraphQL, and Git commands:
+https://docs.google.com/document/d/1Z1eRJKmij-XvYKwSyHhigLn6QZrnj1BTvQToV_H5yug/edit?usp=sharing
+
+RDS PostgreSQL database:
+https://docs.google.com/document/d/1mPFANGZbR3hJGHzZTbF0ZFtG7C8ICNHMZmCplvWh394/edit?usp=sharing
+
+
 
 
 <!-- TABLE OF CONTENTS -->
